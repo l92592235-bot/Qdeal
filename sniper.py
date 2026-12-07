@@ -55,6 +55,7 @@ USER_AGENTS = [
 ]
 
 ASIN_PATTERN = re.compile(r"(?:/dp/|/gp/product/)([A-Z0-9]{10})")
+DISCOUNT_BADGE_PATTERN = re.compile(r"(?:(\d{1,2})\s*%\s*off|-(\d{1,2})\s*%)", re.IGNORECASE)
 
 
 def load_sent_deals() -> dict[str, Any]:
@@ -96,6 +97,23 @@ def apply_stealth(context: BrowserContext, page: Page) -> None:
         Stealth().apply_stealth_sync(page)
 
 
+def dismiss_soft_gate(page: Page) -> None:
+    for selector in [
+        'button:has-text("Continue shopping")',
+        'a:has-text("Continue shopping")',
+        'input[value="Continue shopping"]',
+    ]:
+        try:
+            btn = page.locator(selector).first
+            if btn.count() > 0 and btn.is_visible():
+                btn.click(timeout=3000)
+                page.wait_for_load_state("domcontentloaded", timeout=15000)
+                time.sleep(2)
+                return
+        except Exception:
+            continue
+
+
 def parse_price(raw_text: str | None) -> float | None:
     if not raw_text:
         return None
@@ -115,7 +133,7 @@ def first_text(page: Page, selectors: list[str]) -> str | None:
         try:
             locator = page.locator(selector).first
             if locator.count() > 0:
-                text = locator.inner_text(timeout=2000).strip()
+                text = locator.inner_text(timeout=3000).strip()
                 if text:
                     return text
         except Exception:
@@ -237,11 +255,12 @@ def collect_candidate_asins(page: Page, seen_asins: set[str]) -> list[str]:
     if "goldbox" in DEALS_URL:
         urls_to_try.append("https://www.amazon.com/deals")
 
-    candidates: list[str] = []
+    high_discount: list[str] = []
+    unknown_discount: list[str] = []
     visited_in_scan: set[str] = set()
 
     for url in urls_to_try:
-        if len(candidates) >= MAX_ITEMS_PER_RUN:
+        if len(high_discount) >= MAX_ITEMS_PER_RUN:
             break
         print(f"[INFO] Navigating to {url} ...")
         try:
@@ -250,46 +269,55 @@ def collect_candidate_asins(page: Page, seen_asins: set[str]) -> list[str]:
             print(f"[WARN] Timeout loading {url}; trying next source.")
             continue
 
+        dismiss_soft_gate(page)
         time.sleep(DELAY_SECONDS)
 
-        for _ in range(3):
-            page.mouse.wheel(0, 1400)
+        for _ in range(4):
+            page.mouse.wheel(0, 1600)
             time.sleep(2)
 
-        hrefs: list[str] = page.eval_on_selector_all(
+        card_entries: list[dict[str, str]] = page.eval_on_selector_all(
             "a[href]",
-            "els => els.map(e => e.getAttribute('href')).filter(Boolean)",
-        )
-        data_asins: list[str] = page.eval_on_selector_all(
-            "[data-asin]",
-            "els => els.map(e => e.getAttribute('data-asin')).filter(Boolean)",
+            """els => els.map(e => {
+                const href = e.getAttribute('href') || '';
+                const card = e.closest('[data-testid*="card"], [data-deal-id], [data-asin], [class*="DealCard"], [class*="ProductCard"], li, article') || e.parentElement;
+                const text = card ? (card.innerText || '') : '';
+                return { href, text };
+            })""",
         )
 
-        for asin in data_asins:
-            asin_clean = asin.strip().upper()
-            if re.fullmatch(r"[A-Z0-9]{10}", asin_clean) and asin_clean not in seen_asins and asin_clean not in visited_in_scan:
-                visited_in_scan.add(asin_clean)
-                candidates.append(asin_clean)
-
-        for href in hrefs:
-            match = ASIN_PATTERN.search(href)
+        for entry in card_entries:
+            match = ASIN_PATTERN.search(entry.get("href", ""))
             if not match:
                 continue
             asin_clean = match.group(1).upper()
-            if asin_clean not in seen_asins and asin_clean not in visited_in_scan:
-                visited_in_scan.add(asin_clean)
-                candidates.append(asin_clean)
+            if asin_clean in seen_asins or asin_clean in visited_in_scan:
+                continue
+            visited_in_scan.add(asin_clean)
 
-        if not candidates:
+            card_text = entry.get("text", "")
+            badge_match = DISCOUNT_BADGE_PATTERN.search(card_text)
+            if badge_match:
+                pct = int(badge_match.group(1) or badge_match.group(2))
+                if pct >= MIN_DISCOUNT_PERCENT:
+                    high_discount.append(asin_clean)
+            else:
+                unknown_discount.append(asin_clean)
+
+        if not high_discount and not unknown_discount:
             html_content = page.content()
             for match in ASIN_PATTERN.finditer(html_content):
                 asin_clean = match.group(1).upper()
                 if asin_clean not in seen_asins and asin_clean not in visited_in_scan:
                     visited_in_scan.add(asin_clean)
-                    candidates.append(asin_clean)
+                    unknown_discount.append(asin_clean)
 
-    print(f"[INFO] Found {len(candidates)} new candidate ASINs (capping at {MAX_ITEMS_PER_RUN}).")
-    return candidates[:MAX_ITEMS_PER_RUN]
+    prioritized = high_discount + unknown_discount
+    print(
+        f"[INFO] Found {len(high_discount)} cards >= {MIN_DISCOUNT_PERCENT}% off "
+        f"and {len(unknown_discount)} unbadged ASINs (capping at {MAX_ITEMS_PER_RUN})."
+    )
+    return prioritized[:MAX_ITEMS_PER_RUN]
 
 
 def scrape_product_details(page: Page, asin: str) -> dict[str, Any] | None:
@@ -302,14 +330,34 @@ def scrape_product_details(page: Page, asin: str) -> dict[str, Any] | None:
         print(f"[WARN] Timeout loading ASIN {asin}; skipping.")
         return None
 
+    dismiss_soft_gate(page)
+
+    try:
+        page.wait_for_selector("#productTitle, #title, h1", timeout=7000)
+    except PlaywrightTimeoutError:
+        pass
+
     page_text = page.content()
     if "Type the characters you see in this image" in page_text or "api-services-support@amazon.com" in page_text:
         print(f"[WARN] Amazon bot check encountered on ASIN {asin}; skipping.")
         return None
 
-    title = first_text(page, ["#productTitle", "#title span", "h1#title"])
+    title = first_text(page, ["#productTitle", "#title span", "h1#title", "h1"])
     if not title:
-        print(f"[SKIP] Missing title for {asin}.")
+        meta_title = None
+        try:
+            meta_title = page.locator('meta[name="title"]').first.get_attribute("content")
+        except Exception:
+            pass
+        if meta_title:
+            title = re.sub(r"^Amazon\.com:\s*", "", meta_title).strip()
+
+    if not title:
+        try:
+            doc_title = page.title()
+        except Exception:
+            doc_title = ""
+        print(f"[SKIP] Missing title for {asin} (page_title={doc_title!r}).")
         return None
 
     if not check_in_stock(page):
@@ -339,6 +387,7 @@ def scrape_product_details(page: Page, asin: str) -> dict[str, Any] | None:
         [
             "#corePriceDisplay_desktop_feature_div .basisPrice .a-offscreen",
             "#corePriceDisplay_desktop_feature_div .a-text-price .a-offscreen",
+            "[data-a-strike='true'] .a-offscreen",
             ".basisPrice .a-offscreen",
             ".a-price.a-text-price .a-offscreen",
             "#listPrice",
@@ -346,6 +395,21 @@ def scrape_product_details(page: Page, asin: str) -> dict[str, Any] | None:
         ],
     )
     original_price = parse_price(original_price_raw)
+
+    if deal_price is not None and (original_price is None or original_price <= deal_price):
+        savings_text = first_text(
+            page,
+            [
+                "#corePriceDisplay_desktop_feature_div .savingsPercentage",
+                ".savingsPercentage",
+            ],
+        )
+        if savings_text:
+            pct_match = re.search(r"(\d{1,2})\s*%", savings_text)
+            if pct_match:
+                pct_val = int(pct_match.group(1))
+                if 1 <= pct_val < 99:
+                    original_price = round(deal_price / (1 - pct_val / 100), 2)
 
     if deal_price is None or original_price is None or original_price <= deal_price:
         print(f"[SKIP] {asin} missing valid deal/original price pair (deal={deal_price}, orig={original_price}).")
@@ -395,6 +459,10 @@ def main() -> None:
             viewport={"width": 1366, "height": 768},
             locale="en-US",
             timezone_id="America/New_York",
+            extra_http_headers={
+                "Accept-Language": "en-US,en;q=0.9",
+                "Referer": "https://www.amazon.com/gp/goldbox",
+            },
         )
         page = context.new_page()
         apply_stealth(context, page)
