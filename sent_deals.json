@@ -1,4 +1,60 @@
 {
-  "sent_asins": [],
-  "deals": {}
+  "sent_asins": [
+    "B0GHY4PR3N",
+    "B0GHY652MM",
+    "B0GMSKV7GK",
+    "B0GHY16FHK",
+    "B0H7WPDG98",
+    "B08TPCHYLW"
+  ],
+  "deals": {
+    "B0GHY4PR3N": {
+      "title": "JBL Tune 530BT (2026) – Wireless On-Ear Bluetooth Headphones (Black)",
+      "deal_price": 29.95,
+      "original_price": 59.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GHY4PR3N?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-07T15:19:20.026453+00:00"
+    },
+    "B0GHY652MM": {
+      "title": "JBL Tune 530BT (2026) – Wireless On-Ear Bluetooth Headphones (Blue)",
+      "deal_price": 29.95,
+      "original_price": 59.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GHY652MM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-07T15:19:45.278775+00:00"
+    },
+    "B0GMSKV7GK": {
+      "title": "JBL Tune 530BT (2026) – Wireless On-Ear Bluetooth Headphones (Purple)",
+      "deal_price": 29.95,
+      "original_price": 59.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GMSKV7GK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-07T15:19:58.197088+00:00"
+    },
+    "B0GHY16FHK": {
+      "title": "JBL Tune 530BT (2026) – Wireless On-Ear Bluetooth Headphones (White)",
+      "deal_price": 29.95,
+      "original_price": 59.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GHY16FHK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-07T15:20:11.216663+00:00"
+    },
+    "B0H7WPDG98": {
+      "title": "Air Purifier for Large Room, Cleans 2,400 ft² in 30 Mins, 3-Stage True HEPA, 360° Airflow, Large Touch Display Control, Real-Time Air Quality (PM2.5) Display, Ultra-Quiet 20dB Sleep Mode, HAP602 White",
+      "deal_price": 89.99,
+      "original_price": 292.99,
+      "discount_percent": 69,
+      "affiliate_link": "https://amazon.com/dp/B0H7WPDG98?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-07T15:20:24.229438+00:00"
+    },
+    "B08TPCHYLW": {
+      "title": "Lancôme Lash Idôle Mascara - Lash-Lifting & Volumizing Mascara - Black",
+      "deal_price": 15.0,
+      "original_price": 30.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B08TPCHYLW?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-07T15:20:37.406471+00:00"
+    }
+  }
 }
