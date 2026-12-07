@@ -46,12 +46,11 @@ DEALS_URL = "https://www.amazon.com/gp/goldbox"
 SENT_DEALS_FILE = Path(__file__).resolve().parent / "sent_deals.json"
 
 USER_AGENTS = [
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0",
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
 ]
 
 ASIN_PATTERN = re.compile(r"(?:/dp/|/gp/product/)([A-Z0-9]{10})")
@@ -101,17 +100,27 @@ def dismiss_soft_gate(page: Page) -> None:
     for selector in [
         'button:has-text("Continue shopping")',
         'a:has-text("Continue shopping")',
-        'input[value="Continue shopping"]',
+        'input[value*="Continue"]',
+        'form[action*="validateCaptcha"] button[type="submit"]',
     ]:
         try:
             btn = page.locator(selector).first
             if btn.count() > 0 and btn.is_visible():
-                btn.click(timeout=3000)
+                print("[INFO] Dismissing Amazon soft-gate ('Continue shopping')...")
+                btn.click(timeout=4000)
                 page.wait_for_load_state("domcontentloaded", timeout=15000)
                 time.sleep(2)
                 return
         except Exception:
             continue
+
+
+def body_snippet(page: Page) -> str:
+    try:
+        raw = page.inner_text("body", timeout=2000)
+        return " ".join(raw.split())[:140]
+    except Exception:
+        return ""
 
 
 def parse_price(raw_text: str | None) -> float | None:
@@ -270,18 +279,42 @@ def collect_candidate_asins(page: Page, seen_asins: set[str]) -> list[str]:
             continue
 
         dismiss_soft_gate(page)
+        try:
+            page.wait_for_selector('a[href*="/dp/"]', timeout=10000)
+        except PlaywrightTimeoutError:
+            pass
+
+        try:
+            fifty_filter = page.get_by_text("50% off or more", exact=False).first
+            if fifty_filter.count() > 0 and fifty_filter.is_visible():
+                print("[INFO] Applying '50% off or more' filter on deals page...")
+                fifty_filter.click(timeout=3000)
+                time.sleep(3)
+        except Exception:
+            pass
+
         time.sleep(DELAY_SECONDS)
 
         for _ in range(4):
             page.mouse.wheel(0, 1600)
             time.sleep(2)
 
+        print(f"[INFO] Deals page loaded: title={page.title()!r}")
+
         card_entries: list[dict[str, str]] = page.eval_on_selector_all(
             "a[href]",
             """els => els.map(e => {
                 const href = e.getAttribute('href') || '';
-                const card = e.closest('[data-testid*="card"], [data-deal-id], [data-asin], [class*="DealCard"], [class*="ProductCard"], li, article') || e.parentElement;
-                const text = card ? (card.innerText || '') : '';
+                let node = e.parentElement;
+                let text = '';
+                for (let i = 0; i < 6 && node; i++) {
+                    const t = node.innerText || '';
+                    if (t.includes('%') || t.includes('$')) {
+                        text = t;
+                        if (t.includes('%') && t.includes('$')) break;
+                    }
+                    node = node.parentElement;
+                }
                 return { href, text };
             })""",
         )
@@ -357,7 +390,7 @@ def scrape_product_details(page: Page, asin: str) -> dict[str, Any] | None:
             doc_title = page.title()
         except Exception:
             doc_title = ""
-        print(f"[SKIP] Missing title for {asin} (page_title={doc_title!r}).")
+        print(f"[SKIP] Missing title for {asin} (page_title={doc_title!r}, body={body_snippet(page)!r}).")
         return None
 
     if not check_in_stock(page):
@@ -498,3 +531,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+        
