@@ -15,7 +15,8 @@
     "B0DJGDC3BD",
     "B0CRTR3PMF",
     "B0CNY1YVDD",
-    "B07CLXD2V4"
+    "B07CLXD2V4",
+    "B0CRTYZG5C"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -145,6 +146,14 @@
       "discount_percent": 60,
       "affiliate_link": "https://amazon.com/dp/B07CLXD2V4?tag=golfdeals0d6-20",
       "sent_at": "2026-12-08T05:36:38.130192+00:00"
+    },
+    "B0CRTYZG5C": {
+      "title": "soundcore P30i by Anker Noise Cancelling Earbuds, Hands-Free Viewing",
+      "deal_price": 24.99,
+      "original_price": 49.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CRTYZG5C?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T05:54:51.771404+00:00"
     }
   }
 }
