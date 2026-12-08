@@ -16,7 +16,8 @@
     "B0CRTR3PMF",
     "B0CNY1YVDD",
     "B07CLXD2V4",
-    "B0CRTYZG5C"
+    "B0CRTYZG5C",
+    "B0F3BB8D37"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -154,6 +155,14 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0CRTYZG5C?tag=golfdeals0d6-20",
       "sent_at": "2026-12-08T05:54:51.771404+00:00"
+    },
+    "B0F3BB8D37": {
+      "title": "Blink Mini 2K+ (newest model) – Plug-in Home & Pet Indoor Security Camera with 2K video resolution, night vision, enhanced audio, motion detection – 1 camera (Black)",
+      "deal_price": 15.99,
+      "original_price": 39.99,
+      "discount_percent": 60,
+      "affiliate_link": "https://amazon.com/dp/B0F3BB8D37?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T12:43:21.204043+00:00"
     }
   }
 }
