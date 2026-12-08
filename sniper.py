@@ -63,10 +63,8 @@ SENT_DEALS_FILE = Path(__file__).resolve().parent / "sent_deals.json"
 
 USER_AGENTS = [
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0",
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
 ]
 
 ASIN_PATTERN = re.compile(r"(?:/dp/|/gp/product/)([A-Z0-9]{10})")
@@ -590,9 +588,16 @@ def collect_candidate_asins(page: Page, seen_asins: set[str]) -> list[str]:
 
         time.sleep(DELAY_SECONDS)
 
-        for _ in range(4):
-            page.mouse.wheel(0, 1600)
-            time.sleep(2)
+        for _ in range(8):
+            page.mouse.wheel(0, 1800)
+            time.sleep(1.5)
+            try:
+                more_btn = page.get_by_text("View more deals", exact=False).first
+                if more_btn.count() > 0 and more_btn.is_visible():
+                    more_btn.click(timeout=2000)
+                    time.sleep(2)
+            except Exception:
+                pass
 
         print(f"[INFO] Deals page loaded: title={page.title()!r}")
 
@@ -679,6 +684,17 @@ def scrape_product_details(page: Page, asin: str) -> dict[str, Any] | None:
             pass
         if meta_title:
             title = re.sub(r"^Amazon\.com:\s*", "", meta_title).strip()
+
+    if not title and "skip to main content" in body_snippet(page).lower():
+        print(f"[INFO] Stripped header shell on {asin}; waiting 5s and retrying /gp/product/{asin}...")
+        time.sleep(5)
+        try:
+            page.goto(f"https://www.amazon.com/gp/product/{asin}?th=1&psc=1", wait_until="load", timeout=45000)
+            dismiss_soft_gate(page)
+            page.wait_for_selector("#productTitle, #title, h1", timeout=7000)
+        except Exception:
+            pass
+        title = first_text(page, ["#productTitle", "#title span", "h1#title", "h1"])
 
     if not title:
         try:
