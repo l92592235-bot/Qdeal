@@ -7,6 +7,7 @@ prevents duplicates via sent_deals.json, and broadcasts Arabic alerts via Telegr
 
 from __future__ import annotations
 
+import base64
 import html
 import json
 import os
@@ -14,25 +15,11 @@ import random
 import re
 import time
 from datetime import datetime, timezone
-from io import BytesIO
 from pathlib import Path
 from typing import Any
 
 import requests
-
-try:
-    from PIL import Image, ImageDraw, ImageFont  # type: ignore
-except ImportError:
-    Image = ImageDraw = ImageFont = None  # type: ignore
-
-try:
-    import arabic_reshaper  # type: ignore
-    from bidi.algorithm import get_display  # type: ignore
-except ImportError:
-    arabic_reshaper = None  # type: ignore
-    get_display = None  # type: ignore
-
-from playwright.sync_api import BrowserContext, Page, TimeoutError as PlaywrightTimeoutError, sync_playwright
+from playwright.sync_api import Browser, BrowserContext, Page, TimeoutError as PlaywrightTimeoutError, sync_playwright
 
 try:
     from playwright_stealth import stealth_sync  # type: ignore
@@ -246,65 +233,8 @@ def build_affiliate_link(asin: str) -> str:
     return f"https://amazon.com/dp/{asin}?tag={AMAZON_TAG}"
 
 
-ARABIC_FONT_CACHE = Path("/tmp/Tajawal-Bold.ttf")
-TAJAWAL_FONT_URL = "https://github.com/google/fonts/raw/main/ofl/tajawal/Tajawal-Bold.ttf"
-
-
-def _load_font(size: int, arabic: bool = False) -> Any:
-    if ImageFont is None:
-        return None
-
-    candidates: list[str] = []
-    if arabic:
-        candidates.extend(
-            [
-                "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
-                "/usr/share/fonts/truetype/noto/NotoKufiArabic-Regular.ttf",
-                "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",
-                str(ARABIC_FONT_CACHE),
-            ]
-        )
-    else:
-        candidates.extend(
-            [
-                "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-                "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-                "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
-            ]
-        )
-
-    for path in candidates:
-        if Path(path).is_file():
-            try:
-                return ImageFont.truetype(path, size)
-            except Exception:
-                continue
-
-    if arabic and not ARABIC_FONT_CACHE.is_file():
-        try:
-            font_resp = requests.get(TAJAWAL_FONT_URL, timeout=10)
-            if font_resp.ok and len(font_resp.content) > 10000:
-                ARABIC_FONT_CACHE.write_bytes(font_resp.content)
-                return ImageFont.truetype(str(ARABIC_FONT_CACHE), size)
-        except Exception:
-            pass
-
-    if not arabic:
-        return _load_font(size, arabic=True) if ARABIC_FONT_CACHE.is_file() else ImageFont.load_default()
-    return None
-
-
-def _shape_arabic(text: str) -> str | None:
-    if arabic_reshaper is None or get_display is None:
-        return None
-    try:
-        return get_display(arabic_reshaper.reshape(text))
-    except Exception:
-        return None
-
-
-def render_deal_card_image(deal: dict[str, Any]) -> bytes | None:
-    if Image is None or ImageDraw is None or ImageFont is None:
+def render_deal_card_image(deal: dict[str, Any], browser: Browser | None = None) -> bytes | None:
+    if browser is None:
         return None
 
     try:
@@ -315,134 +245,182 @@ def render_deal_card_image(deal: dict[str, Any]) -> bytes | None:
         )
         if not img_resp.ok or not img_resp.content:
             return None
-        product_img = Image.open(BytesIO(img_resp.content))
+        content_type = (img_resp.headers.get("Content-Type") or "image/jpeg").split(";")[0].strip()
+        if not content_type.startswith("image/"):
+            content_type = "image/jpeg"
+        img_data_uri = f"data:{content_type};base64,{base64.b64encode(img_resp.content).decode('ascii')}"
     except Exception as exc:
         print(f"[WARN] Could not download image for poster ({exc}); using raw image URL.")
         return None
 
+    discount = deal["discount_percent"]
+    title_raw = deal["title"].strip()
+    title_short = title_raw if len(title_raw) <= 68 else title_raw[:65].rstrip() + "..."
+    safe_title = html.escape(title_short)
+    new_price_str = f"${deal['deal_price']:.2f}"
+    old_price_str = f"${deal['original_price']:.2f}"
+
+    card_html = f"""<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  body {{ background: #ffffff; font-family: 'Cairo', 'DejaVu Sans', system-ui, sans-serif; }}
+  #deal-card {{
+    width: 1080px;
+    height: 1140px;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    overflow: hidden;
+  }}
+  .header {{
+    height: 140px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-bottom: 6px solid #f59e0b;
+    padding: 0 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction: ltr;
+  }}
+  .discount-badge {{
+    background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%);
+    color: #ffffff;
+    font-size: 46px;
+    font-weight: 800;
+    padding: 12px 34px;
+    border-radius: 22px;
+    box-shadow: 0 6px 0 #7f1d1d;
+    letter-spacing: -0.5px;
+  }}
+  .header-title {{
+    direction: rtl;
+    color: #fbbf24;
+    font-size: 46px;
+    font-weight: 800;
+  }}
+  .product-stage {{
+    flex: 1;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 34px 56px;
+  }}
+  .product-stage img {{
+    max-width: 940px;
+    max-height: 620px;
+    object-fit: contain;
+  }}
+  .footer {{
+    height: 295px;
+    background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+    border-top: 6px solid #f59e0b;
+    padding: 26px 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }}
+  .product-title {{
+    direction: ltr;
+    color: #f8fafc;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.35;
+    max-width: 960px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }}
+  .price-row {{
+    direction: ltr;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 34px;
+  }}
+  .new-price {{
+    color: #34d399;
+    font-size: 56px;
+    font-weight: 800;
+  }}
+  .old-price {{
+    color: #94a3b8;
+    font-size: 36px;
+    font-weight: 700;
+    text-decoration: line-through;
+    text-decoration-color: #ef4444;
+    text-decoration-thickness: 4px;
+  }}
+  .save-pill {{
+    direction: rtl;
+    background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+    color: #0f172a;
+    font-size: 32px;
+    font-weight: 800;
+    padding: 8px 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 0 #92400e;
+  }}
+  .cta-note {{
+    direction: rtl;
+    color: #cbd5e1;
+    font-size: 27px;
+    font-weight: 700;
+  }}
+</style>
+</head>
+<body>
+  <div id="deal-card">
+    <div class="header">
+      <div class="discount-badge">-{discount}%</div>
+      <div class="header-title">🔥 عرض أمازون الحصري</div>
+    </div>
+    <div class="product-stage">
+      <img src="{img_data_uri}" alt="Product" />
+    </div>
+    <div class="footer">
+      <div class="product-title">{safe_title}</div>
+      <div class="price-row">
+        <span class="new-price">{new_price_str}</span>
+        <span class="old-price">{old_price_str}</span>
+        <span class="save-pill">وفّر {discount}%</span>
+      </div>
+      <div class="cta-note">👇 اضغط على الزر بالأسفل للشراء المباشر</div>
+    </div>
+  </div>
+</body>
+</html>"""
+
+    poster_page: Page | None = None
     try:
-        if product_img.mode in ("RGBA", "LA") or (product_img.mode == "P" and "transparency" in product_img.info):
-            rgba = product_img.convert("RGBA")
-            white_bg = Image.new("RGBA", rgba.size, (255, 255, 255, 255))
-            product_img = Image.alpha_composite(white_bg, rgba).convert("RGB")
-        else:
-            product_img = product_img.convert("RGB")
-
-        card_w, card_h = 1080, 1160
-        canvas = Image.new("RGB", (card_w, card_h), (255, 255, 255))
-        draw = ImageDraw.Draw(canvas)
-
-        header_h = 142
-        draw.rectangle([(0, 0), (card_w, header_h)], fill=(15, 23, 42))
-        draw.rectangle([(0, header_h), (card_w, header_h + 6)], fill=(245, 158, 11))
-
-        font_arabic_lg = _load_font(48, arabic=True)
-        font_arabic_sm = _load_font(30, arabic=True)
-        font_latin_lg = _load_font(54, arabic=False)
-        font_latin_md = _load_font(34, arabic=False)
-        font_latin_sm = _load_font(28, arabic=False)
-
-        discount = deal["discount_percent"]
-        badge_text = f"-{discount}%"
-        draw.rounded_rectangle([(44, 32), (240, 110)], radius=22, fill=(220, 38, 38))
-        bb = draw.textbbox((0, 0), badge_text, font=font_latin_lg)
-        bw, bh = bb[2] - bb[0], bb[3] - bb[1]
-        draw.text((44 + (196 - bw) / 2, 32 + (78 - bh) / 2 - 4), badge_text, font=font_latin_lg, fill=(255, 255, 255))
-
-        ar_header = _shape_arabic("عرض أمازون الحصري") if font_arabic_lg is not None else None
-        if ar_header and font_arabic_lg is not None:
-            hb = draw.textbbox((0, 0), ar_header, font=font_arabic_lg)
-            hw, hh = hb[2] - hb[0], hb[3] - hb[1]
-            draw.text(
-                (275 + (760 - hw) / 2, (header_h - hh) / 2 - 6),
-                ar_header,
-                font=font_arabic_lg,
-                fill=(251, 191, 36),
-            )
-        else:
-            en_header = "AMAZON EXCLUSIVE DEAL"
-            hb = draw.textbbox((0, 0), en_header, font=font_latin_md)
-            hw, hh = hb[2] - hb[0], hb[3] - hb[1]
-            draw.text(
-                (275 + (760 - hw) / 2, (header_h - hh) / 2 - 4),
-                en_header,
-                font=font_latin_md,
-                fill=(251, 191, 36),
-            )
-
-        max_img_w, max_img_h = 940, 640
-        pw, ph = product_img.size
-        scale = min(max_img_w / max(pw, 1), max_img_h / max(ph, 1))
-        new_w, new_h = max(1, int(pw * scale)), max(1, int(ph * scale))
-        resized = product_img.resize((new_w, new_h), Image.Resampling.LANCZOS)
-        img_x = (card_w - new_w) // 2
-        img_y = header_h + 24 + (670 - new_h) // 2
-        canvas.paste(resized, (img_x, img_y))
-
-        footer_y = 856
-        draw.rectangle([(0, footer_y), (card_w, footer_y + 5)], fill=(245, 158, 11))
-        draw.rectangle([(0, footer_y + 5), (card_w, card_h)], fill=(15, 23, 42))
-
-        title_raw = deal["title"].strip()
-        title_short = title_raw if len(title_raw) <= 52 else title_raw[:49].rstrip() + "..."
-        tb = draw.textbbox((0, 0), title_short, font=font_latin_sm)
-        tw = tb[2] - tb[0]
-        draw.text(((card_w - tw) / 2, footer_y + 34), title_short, font=font_latin_sm, fill=(248, 250, 252))
-
-        new_price_str = f"${deal['deal_price']:.2f}"
-        old_price_str = f"${deal['original_price']:.2f}"
-        save_label = _shape_arabic(f"وفّر {discount}%") if font_arabic_sm is not None else None
-
-        np_box = draw.textbbox((0, 0), new_price_str, font=font_latin_lg)
-        op_box = draw.textbbox((0, 0), old_price_str, font=font_latin_md)
-        np_w = np_box[2] - np_box[0]
-        op_w = op_box[2] - op_box[0]
-        pill_w = 210
-        gap = 36
-        total_row_w = np_w + gap + op_w + gap + pill_w
-        start_x = (card_w - total_row_w) / 2
-        row_y = footer_y + 112
-
-        draw.text((start_x, row_y), new_price_str, font=font_latin_lg, fill=(52, 211, 153))
-
-        op_x = start_x + np_w + gap
-        op_y = row_y + 12
-        draw.text((op_x, op_y), old_price_str, font=font_latin_md, fill=(148, 163, 184))
-        strike_y = op_y + (op_box[3] - op_box[1]) // 2 + 2
-        draw.line([(op_x - 6, strike_y), (op_x + op_w + 6, strike_y)], fill=(239, 68, 68), width=4)
-
-        pill_x = op_x + op_w + gap
-        draw.rounded_rectangle([(pill_x, row_y + 4), (pill_x + pill_w, row_y + 62)], radius=16, fill=(245, 158, 11))
-        if save_label and font_arabic_sm is not None:
-            sb = draw.textbbox((0, 0), save_label, font=font_arabic_sm)
-            sw, sh = sb[2] - sb[0], sb[3] - sb[1]
-            draw.text((pill_x + (pill_w - sw) / 2, row_y + 4 + (58 - sh) / 2 - 4), save_label, font=font_arabic_sm, fill=(15, 23, 42))
-        else:
-            en_save = f"SAVE {discount}%"
-            sb = draw.textbbox((0, 0), en_save, font=font_latin_sm)
-            sw, sh = sb[2] - sb[0], sb[3] - sb[1]
-            draw.text((pill_x + (pill_w - sw) / 2, row_y + 4 + (58 - sh) / 2 - 2), en_save, font=font_latin_sm, fill=(15, 23, 42))
-
-        ar_cta = _shape_arabic("اضغط على الزر بالأسفل للشراء المباشر") if font_arabic_sm is not None else None
-        if ar_cta and font_arabic_sm is not None:
-            cb = draw.textbbox((0, 0), ar_cta, font=font_arabic_sm)
-            cw = cb[2] - cb[0]
-            draw.text(((card_w - cw) / 2, footer_y + 225), ar_cta, font=font_arabic_sm, fill=(203, 213, 225))
-        else:
-            en_cta = "Tap the button below to buy on Amazon"
-            cb = draw.textbbox((0, 0), en_cta, font=font_latin_sm)
-            cw = cb[2] - cb[0]
-            draw.text(((card_w - cw) / 2, footer_y + 228), en_cta, font=font_latin_sm, fill=(203, 213, 225))
-
-        out = BytesIO()
-        canvas.save(out, format="PNG", optimize=True)
-        return out.getvalue()
+        poster_page = browser.new_page(viewport={"width": 1080, "height": 1140}, device_scale_factor=1)
+        poster_page.set_content(card_html, wait_until="load", timeout=15000)
+        try:
+            poster_page.evaluate("() => document.fonts ? document.fonts.ready : Promise.resolve()")
+        except Exception:
+            pass
+        poster_page.wait_for_timeout(300)
+        return poster_page.locator("#deal-card").screenshot(type="png")
     except Exception as exc:
-        print(f"[WARN] Poster rendering failed ({exc}); using raw image URL.")
+        print(f"[WARN] Chromium poster rendering failed ({exc}); using raw image URL.")
         return None
+    finally:
+        if poster_page is not None:
+            try:
+                poster_page.close()
+            except Exception:
+                pass
 
 
-def send_telegram_deal(deal: dict[str, Any]) -> bool:
+def send_telegram_deal(deal: dict[str, Any], browser: Browser | None = None) -> bool:
     if "[ضع_" in TELEGRAM_TOKEN or "[ضع_" in CHAT_ID:
         print("[WARN] TELEGRAM_TOKEN or CHAT_ID placeholder is still set. Skipping Telegram API call.")
         return False
@@ -473,7 +451,7 @@ def send_telegram_deal(deal: dict[str, Any]) -> bool:
     }
 
     api_url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendPhoto"
-    poster_bytes = render_deal_card_image(deal)
+    poster_bytes = render_deal_card_image(deal, browser=browser)
 
     try:
         if poster_bytes:
@@ -818,7 +796,7 @@ def main() -> None:
                 print(f"[INFO] Processing item {idx}/{len(candidates)}: {asin}")
                 deal = scrape_product_details(page, asin)
                 if deal:
-                    sent_ok = send_telegram_deal(deal)
+                    sent_ok = send_telegram_deal(deal, browser=browser)
                     if sent_ok:
                         if MAKE_WEBHOOK_URL and webhook_sent_count < MAX_WEBHOOK_POSTS_PER_RUN:
                             if send_make_webhook_deal(deal):
