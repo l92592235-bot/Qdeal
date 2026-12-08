@@ -5,7 +5,14 @@
     "B0GMSKV7GK",
     "B0GHY16FHK",
     "B0H7WPDG98",
-    "B08TPCHYLW"
+    "B08TPCHYLW",
+    "B0FXN2JWST",
+    "B0GFPRVHV2",
+    "B0GFQ141KD",
+    "B0GFQH35ZY",
+    "B0D634BYLV",
+    "B0C6W3D4RM",
+    "B0DJGDC3BD"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -55,6 +62,62 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B08TPCHYLW?tag=golfdeals0d6-20",
       "sent_at": "2026-12-07T15:20:37.406471+00:00"
+    },
+    "B0FXN2JWST": {
+      "title": "Amazon Echo Dot (newest model), Compact smart speaker with brilliant sound and smart home hub, Great for apartments, bedrooms, home offices, Designed for Alexa+, Graphite",
+      "deal_price": 49.99,
+      "original_price": 99.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FXN2JWST?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:05:55.542592+00:00"
+    },
+    "B0GFPRVHV2": {
+      "title": "Amazon Echo Dot (newest model), Compact smart speaker with brilliant sound and smart home hub, Great for apartments, bedrooms, home offices, Designed for Alexa+, Agave Green",
+      "deal_price": 49.99,
+      "original_price": 99.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GFPRVHV2?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:06:09.280311+00:00"
+    },
+    "B0GFQ141KD": {
+      "title": "Amazon Echo Dot (newest model), Compact smart speaker with brilliant sound and smart home hub, Great for apartments, bedrooms, home offices, Designed for Alexa+, Coral Pink",
+      "deal_price": 49.99,
+      "original_price": 99.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GFQ141KD?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:06:23.134494+00:00"
+    },
+    "B0GFQH35ZY": {
+      "title": "Amazon Echo Dot (newest model), Compact smart speaker with brilliant sound and smart home hub, Great for apartments, bedrooms, home offices, Designed for Alexa+, Glacier White",
+      "deal_price": 49.99,
+      "original_price": 99.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GFQH35ZY?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:06:36.979747+00:00"
+    },
+    "B0D634BYLV": {
+      "title": "Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 4-Pack (Black)",
+      "deal_price": 39.99,
+      "original_price": 79.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0D634BYLV?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:06:49.831192+00:00"
+    },
+    "B0C6W3D4RM": {
+      "title": "Amazon Fire TV Stick 4K Select, start streaming in 4K, AI-powered search, and free & live TV, find shows faster with Alexa+",
+      "deal_price": 21.99,
+      "original_price": 49.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0C6W3D4RM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:07:02.744280+00:00"
+    },
+    "B0DJGDC3BD": {
+      "title": "Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setup, find shows faster with Alexa+",
+      "deal_price": 17.99,
+      "original_price": 39.99,
+      "discount_percent": 55,
+      "affiliate_link": "https://amazon.com/dp/B0DJGDC3BD?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-08T01:07:15.763773+00:00"
     }
   }
 }
