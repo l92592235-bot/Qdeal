@@ -18,7 +18,10 @@
     "B07CLXD2V4",
     "B0CRTYZG5C",
     "B0F3BB8D37",
-    "B0H1GNCT7Q"
+    "B0H1GNCT7Q",
+    "B0DZFNQXGL",
+    "B08F6GPQQ7",
+    "B08F6DWKQP"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -172,6 +175,30 @@
       "discount_percent": 55,
       "affiliate_link": "https://amazon.com/dp/B0H1GNCT7Q?tag=golfdeals0d6-20",
       "sent_at": "2026-12-09T01:56:18.105563+00:00"
+    },
+    "B0DZFNQXGL": {
+      "title": "CHEF iQ Sense | Smart Wireless Meat Thermometer | 2 Ultra-Thin Probes | WiFi Unlimited Range | 1000°F Heat Safe | 5 Sensors | BBQ, Grill, Oven, Smoker, Air Fryer | Gen3",
+      "deal_price": 78.98,
+      "original_price": 179.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0DZFNQXGL?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-09T06:18:54.016812+00:00"
+    },
+    "B08F6GPQQ7": {
+      "title": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, White",
+      "deal_price": 79.99,
+      "original_price": 179.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B08F6GPQQ7?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-09T06:19:09.166053+00:00"
+    },
+    "B08F6DWKQP": {
+      "title": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, Black",
+      "deal_price": 79.99,
+      "original_price": 179.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B08F6DWKQP?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-09T06:19:23.274800+00:00"
     }
   }
 }
