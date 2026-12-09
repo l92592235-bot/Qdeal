@@ -17,7 +17,8 @@
     "B0CNY1YVDD",
     "B07CLXD2V4",
     "B0CRTYZG5C",
-    "B0F3BB8D37"
+    "B0F3BB8D37",
+    "B0H1GNCT7Q"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -163,6 +164,14 @@
       "discount_percent": 60,
       "affiliate_link": "https://amazon.com/dp/B0F3BB8D37?tag=golfdeals0d6-20",
       "sent_at": "2026-12-08T12:43:21.204043+00:00"
+    },
+    "B0H1GNCT7Q": {
+      "title": "ULTIMEA Skywave X100 Dual 9.2.6 THX-Tuned Wireless Surround Sound System",
+      "deal_price": 999.0,
+      "original_price": 2199.0,
+      "discount_percent": 55,
+      "affiliate_link": "https://amazon.com/dp/B0H1GNCT7Q?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-09T01:56:18.105563+00:00"
     }
   }
 }
