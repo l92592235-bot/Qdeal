@@ -21,7 +21,8 @@
     "B0H1GNCT7Q",
     "B0DZFNQXGL",
     "B08F6GPQQ7",
-    "B08F6DWKQP"
+    "B08F6DWKQP",
+    "B0HB3NQNFM"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -199,6 +200,14 @@
       "discount_percent": 56,
       "affiliate_link": "https://amazon.com/dp/B08F6DWKQP?tag=golfdeals0d6-20",
       "sent_at": "2026-12-09T06:19:23.274800+00:00"
+    },
+    "B0HB3NQNFM": {
+      "title": "NIMO 15.6\" FHD Light-Gaming-Laptop, 8 Cores AMD Ryzen 7 8GB RAM 512GB SSD (Beat i7 12650H up to 4.75GHz) Radeon 680M, 100W Fast PD Backlit-KB AI Content Creators & Student Entertainment Productivity",
+      "deal_price": 599.99,
+      "original_price": 1199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HB3NQNFM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-09T06:42:26.871470+00:00"
     }
   }
 }
