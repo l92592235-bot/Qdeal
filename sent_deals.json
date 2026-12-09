@@ -22,7 +22,8 @@
     "B0DZFNQXGL",
     "B08F6GPQQ7",
     "B08F6DWKQP",
-    "B0HB3NQNFM"
+    "B0HB3NQNFM",
+    "B0FWDS4W4V"
   ],
   "deals": {
     "B0GHY4PR3N": {
@@ -208,6 +209,14 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0HB3NQNFM?tag=golfdeals0d6-20",
       "sent_at": "2026-12-09T06:42:26.871470+00:00"
+    },
+    "B0FWDS4W4V": {
+      "title": "Ring Floodlight Cam 2K (newest model), Home or business security, Black",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FWDS4W4V?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-09T07:22:49.985845+00:00"
     }
   }
 }
