@@ -9,7 +9,12 @@
     "B0GFY8SZTK",
     "B0H1JCRX3W",
     "B0FWDXNQYJ",
-    "B08F6DWKQP"
+    "B08F6DWKQP",
+    "B08F6GPQQ7",
+    "B0FWDS4W4V",
+    "B0FWFJ5Q2Z",
+    "B0F14N7HHH",
+    "B0F68QBF3C"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -91,6 +96,46 @@
       "discount_percent": 56,
       "affiliate_link": "https://amazon.com/dp/B08F6DWKQP?tag=golfdeals0d6-20",
       "sent_at": "2026-12-10T05:43:06.264317+00:00"
+    },
+    "B08F6GPQQ7": {
+      "title": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, White",
+      "deal_price": 79.99,
+      "original_price": 179.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B08F6GPQQ7?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T08:32:02.059493+00:00"
+    },
+    "B0FWDS4W4V": {
+      "title": "Ring Floodlight Cam 2K (newest model), Home or business security, Black",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FWDS4W4V?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T08:32:17.128531+00:00"
+    },
+    "B0FWFJ5Q2Z": {
+      "title": "Ring Floodlight Cam 2K (newest model), Wide-angle Retinal video, White",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FWFJ5Q2Z?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T08:32:31.508484+00:00"
+    },
+    "B0F14N7HHH": {
+      "title": "Ring Battery Doorbell 2K Plus (newest model), Nickel Silver",
+      "deal_price": 89.99,
+      "original_price": 179.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0F14N7HHH?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T08:32:46.391527+00:00"
+    },
+    "B0F68QBF3C": {
+      "title": "True Classic Mens T-Shirts, Novelty Short Sleeve Crew Neck T Shirts for Men",
+      "deal_price": 99.99,
+      "original_price": 209.94,
+      "discount_percent": 52,
+      "affiliate_link": "https://amazon.com/dp/B0F68QBF3C?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T08:33:00.891377+00:00"
     }
   }
 }
