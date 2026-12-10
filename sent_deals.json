@@ -19,7 +19,12 @@
     "B0DGQR6KRT",
     "B0H1JH175K",
     "B0H7WPDG98",
-    "B0GGDF1M6P"
+    "B0GGDF1M6P",
+    "B0HC1RSNP2",
+    "B0H1GNCT7Q",
+    "B0HQMQQKX7",
+    "B0HMN51T3P",
+    "B0CNY1YVDD"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -181,6 +186,46 @@
       "discount_percent": 71,
       "affiliate_link": "https://amazon.com/dp/B0GGDF1M6P?tag=golfdeals0d6-20",
       "sent_at": "2026-12-10T13:42:21.402248+00:00"
+    },
+    "B0HC1RSNP2": {
+      "title": "HP New Released 17.3\" Laptop, 10-Core Intel Core 5 (Beats Ryzen 7 7730U), 16GB RAM • 1TB Storage(512GB SSD + 512GB External), Numeric Keypad, Long Battery Life, Win11 with MS365 for The Web",
+      "deal_price": 699.99,
+      "original_price": 1399.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HC1RSNP2?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T17:39:59.749643+00:00"
+    },
+    "B0H1GNCT7Q": {
+      "title": "ULTIMEA Skywave X100 Dual 9.2.6 THX-Tuned Wireless Surround Sound System",
+      "deal_price": 999.0,
+      "original_price": 2199.0,
+      "discount_percent": 55,
+      "affiliate_link": "https://amazon.com/dp/B0H1GNCT7Q?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T17:40:14.372518+00:00"
+    },
+    "B0HQMQQKX7": {
+      "title": "HP Laptop 2027, Office 365, 128GB UFS+1TB Cloud Storage, Intel 4-Core CPU",
+      "deal_price": 329.99,
+      "original_price": 1099.0,
+      "discount_percent": 70,
+      "affiliate_link": "https://amazon.com/dp/B0HQMQQKX7?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T17:40:41.430333+00:00"
+    },
+    "B0HMN51T3P": {
+      "title": "Permanent Outdoor Lights for House, 150ft Smart RGB Christmas Lights",
+      "deal_price": 99.99,
+      "original_price": 216.99,
+      "discount_percent": 54,
+      "affiliate_link": "https://amazon.com/dp/B0HMN51T3P?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T17:41:07.158960+00:00"
+    },
+    "B0CNY1YVDD": {
+      "title": "Chefman Air Fryer – 6 QT Compact Airfryer for Quick & Easy Meals in Minutes, Features Hi-Fry Technology for Extra Crisp, Touchscreen Controls with 4 Presets, Nonstick & Dishwasher Safe Basket - Black",
+      "deal_price": 59.99,
+      "original_price": 119.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CNY1YVDD?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T17:41:20.921297+00:00"
     }
   }
 }
