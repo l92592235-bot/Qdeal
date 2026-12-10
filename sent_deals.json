@@ -14,7 +14,12 @@
     "B0FWDS4W4V",
     "B0FWFJ5Q2Z",
     "B0F14N7HHH",
-    "B0F68QBF3C"
+    "B0F68QBF3C",
+    "B0DZHR44J9",
+    "B0DGQR6KRT",
+    "B0H1JH175K",
+    "B0H7WPDG98",
+    "B0GGDF1M6P"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -136,6 +141,46 @@
       "discount_percent": 52,
       "affiliate_link": "https://amazon.com/dp/B0F68QBF3C?tag=golfdeals0d6-20",
       "sent_at": "2026-12-10T08:33:00.891377+00:00"
+    },
+    "B0DZHR44J9": {
+      "title": "Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime, Twilight Blue - Limited Edition Color",
+      "deal_price": 167.0,
+      "original_price": 359.0,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0DZHR44J9?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T13:36:49.732453+00:00"
+    },
+    "B0DGQR6KRT": {
+      "title": "Shark SpeedStyle Ionic Hair Dryer w/Concentrator, Lightweight, HD301",
+      "deal_price": 99.0,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DGQR6KRT?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T13:41:37.754265+00:00"
+    },
+    "B0H1JH175K": {
+      "title": "Ring Outdoor Cam 2K (newest model), Plug-In, Home or business security, Wide-Angle Retinal 2K Video, 6x Enhanced Zoom, Night Vision, 3-Pack, White",
+      "deal_price": 149.97,
+      "original_price": 299.97,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H1JH175K?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T13:41:52.181599+00:00"
+    },
+    "B0H7WPDG98": {
+      "title": "Air Purifier for Large Room, Cleans 2,400 ft² in 30 Mins, 3-Stage True HEPA, 360° Airflow, Large Touch Display Control, Real-Time Air Quality (PM2.5) Display, Ultra-Quiet 20dB Sleep Mode, HAP602 White",
+      "deal_price": 89.99,
+      "original_price": 292.99,
+      "discount_percent": 69,
+      "affiliate_link": "https://amazon.com/dp/B0H7WPDG98?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T13:42:06.754982+00:00"
+    },
+    "B0GGDF1M6P": {
+      "title": "Blink Outdoor XR+ — Extended Range Wireless Outdoor 4 Camera with 10x security coverage powered by Blink's proprietary XR technology — 4 camera system",
+      "deal_price": 99.99,
+      "original_price": 349.99,
+      "discount_percent": 71,
+      "affiliate_link": "https://amazon.com/dp/B0GGDF1M6P?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T13:42:21.402248+00:00"
     }
   }
 }
