@@ -1,0 +1,96 @@
+{
+  "sent_asins": [
+    "B0D7N2KWLH",
+    "B0C1QQYP53",
+    "B0D4Z9C562",
+    "B0DHLTCYWH",
+    "B0FRPDXJYC",
+    "B0GG1YNSPD",
+    "B0GFY8SZTK",
+    "B0H1JCRX3W",
+    "B0FWDXNQYJ",
+    "B08F6DWKQP"
+  ],
+  "deals": {
+    "B0D7N2KWLH": {
+      "title": "iRestore Red Light Therapy for Face, LED Face Mask for Wrinkles, 360 LEDs",
+      "deal_price": 349.0,
+      "original_price": 799.0,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0D7N2KWLH?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:36:21.055360+00:00"
+    },
+    "B0C1QQYP53": {
+      "title": "JBL Tune Flex - True Wireless Noise Cancelling Earbuds (Blue), Small",
+      "deal_price": 44.95,
+      "original_price": 99.95,
+      "discount_percent": 55,
+      "affiliate_link": "https://amazon.com/dp/B0C1QQYP53?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:37:18.122921+00:00"
+    },
+    "B0D4Z9C562": {
+      "title": "Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime, Sandstone",
+      "deal_price": 167.0,
+      "original_price": 359.0,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0D4Z9C562?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:38:14.444697+00:00"
+    },
+    "B0DHLTCYWH": {
+      "title": "Blink Outdoor 4 – Wireless smart security camera, two-year battery life, 1080p HD day and infrared night live view, two-way talk. Sync Module Core included – 5 camera system",
+      "deal_price": 74.99,
+      "original_price": 299.99,
+      "discount_percent": 75,
+      "affiliate_link": "https://amazon.com/dp/B0DHLTCYWH?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:41:38.754547+00:00"
+    },
+    "B0FRPDXJYC": {
+      "title": "Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Graphite",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FRPDXJYC?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:41:53.624631+00:00"
+    },
+    "B0GG1YNSPD": {
+      "title": "Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Coral Pink",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GG1YNSPD?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:42:08.553156+00:00"
+    },
+    "B0GFY8SZTK": {
+      "title": "Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Glacier White",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GFY8SZTK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:42:23.084448+00:00"
+    },
+    "B0H1JCRX3W": {
+      "title": "Ring Outdoor Cam 2K (newest model), Battery, Home or business security, Wide-Angle Retinal 2K Video, 6x Enhanced Zoom, Night Vision, 3-Pack, White",
+      "deal_price": 149.97,
+      "original_price": 299.97,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H1JCRX3W?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:42:37.133523+00:00"
+    },
+    "B0FWDXNQYJ": {
+      "title": "Ring Outdoor Cam 2K (newest model), Wide-angle Retinal video, Black",
+      "deal_price": 49.99,
+      "original_price": 99.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FWDXNQYJ?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:42:51.857502+00:00"
+    },
+    "B08F6DWKQP": {
+      "title": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, Black",
+      "deal_price": 79.99,
+      "original_price": 179.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B08F6DWKQP?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T05:43:06.264317+00:00"
+    }
+  }
+}
