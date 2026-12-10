@@ -24,7 +24,10 @@
     "B0H1GNCT7Q",
     "B0HQMQQKX7",
     "B0HMN51T3P",
-    "B0CNY1YVDD"
+    "B0CNY1YVDD",
+    "B0H1JL56N6",
+    "B0FWDSZ6Q2",
+    "B0G4XV3HB6"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -226,6 +229,30 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0CNY1YVDD?tag=golfdeals0d6-20",
       "sent_at": "2026-12-10T17:41:20.921297+00:00"
+    },
+    "B0H1JL56N6": {
+      "title": "Ring Outdoor Cam 2K (newest model), Battery, Home or business security, Wide-Angle Retinal 2K Video, 6x Enhanced Zoom, Night Vision, 3-Pack, Black",
+      "deal_price": 149.97,
+      "original_price": 299.97,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H1JL56N6?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T21:46:01.547909+00:00"
+    },
+    "B0FWDSZ6Q2": {
+      "title": "Ring Outdoor Cam 2K (newest model), Wide-angle Retinal video, White",
+      "deal_price": 49.99,
+      "original_price": 99.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FWDSZ6Q2?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T21:46:17.859353+00:00"
+    },
+    "B0G4XV3HB6": {
+      "title": "True Classic Mens T-Shirts, Novelty Short Sleeve Crew Neck T Shirts for Men",
+      "deal_price": 98.99,
+      "original_price": 209.94,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0G4XV3HB6?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-10T21:46:45.519234+00:00"
     }
   }
 }
