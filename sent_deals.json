@@ -38,7 +38,12 @@
     "B0FFGPRMXY",
     "B0FFGR9YXN",
     "B0GGDX4WLC",
-    "B0CD2ZW34H"
+    "B0CD2ZW34H",
+    "B0BBYF2SXX",
+    "B0BC27MM5Z",
+    "B005CXG1X0",
+    "B0B6GLQJMV",
+    "B08R6KMBQT"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -352,6 +357,46 @@
       "discount_percent": 60,
       "affiliate_link": "https://amazon.com/dp/B0CD2ZW34H?tag=golfdeals0d6-20",
       "sent_at": "2026-12-11T08:12:12.727143+00:00"
+    },
+    "B0BBYF2SXX": {
+      "title": "Marshall Acton III Bluetooth Home Speaker - Cream",
+      "deal_price": 149.99,
+      "original_price": 299.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0BBYF2SXX?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T11:18:08.305094+00:00"
+    },
+    "B0BC27MM5Z": {
+      "title": "Marshall Acton III Bluetooth Home Speaker - Black",
+      "deal_price": 149.99,
+      "original_price": 299.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0BC27MM5Z?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T11:19:05.022169+00:00"
+    },
+    "B005CXG1X0": {
+      "title": "National Tree Company 7.5ft Pre-Lit Dunhill Fir Artificial Christmas Tree",
+      "deal_price": 223.97,
+      "original_price": 679.99,
+      "discount_percent": 67,
+      "affiliate_link": "https://amazon.com/dp/B005CXG1X0?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T11:21:50.167172+00:00"
+    },
+    "B0B6GLQJMV": {
+      "title": "Ring Indoor Cam (2nd Gen), Security in 1080p HD video, Black",
+      "deal_price": 19.99,
+      "original_price": 49.99,
+      "discount_percent": 60,
+      "affiliate_link": "https://amazon.com/dp/B0B6GLQJMV?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T11:23:22.703335+00:00"
+    },
+    "B08R6KMBQT": {
+      "title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
+      "deal_price": 59.99,
+      "original_price": 129.99,
+      "discount_percent": 54,
+      "affiliate_link": "https://amazon.com/dp/B08R6KMBQT?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T11:23:37.084088+00:00"
     }
   }
 }
