@@ -43,7 +43,9 @@
     "B0BC27MM5Z",
     "B005CXG1X0",
     "B0B6GLQJMV",
-    "B08R6KMBQT"
+    "B08R6KMBQT",
+    "B09J6BCPHG",
+    "B09JZ5BG26"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -397,6 +399,22 @@
       "discount_percent": 54,
       "affiliate_link": "https://amazon.com/dp/B08R6KMBQT?tag=golfdeals0d6-20",
       "sent_at": "2026-12-11T11:23:37.084088+00:00"
+    },
+    "B09J6BCPHG": {
+      "title": "Ring Spotlight Cam Plus (1st Gen), Home or business security, Black",
+      "deal_price": 69.99,
+      "original_price": 149.99,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B09J6BCPHG?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T14:25:51.754428+00:00"
+    },
+    "B09JZ5BG26": {
+      "title": "Ring Spotlight Cam Plus (1st Gen), Home or business security, White",
+      "deal_price": 69.99,
+      "original_price": 149.99,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B09JZ5BG26?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T14:26:07.515371+00:00"
     }
   }
 }
