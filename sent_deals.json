@@ -27,7 +27,10 @@
     "B0CNY1YVDD",
     "B0H1JL56N6",
     "B0FWDSZ6Q2",
-    "B0G4XV3HB6"
+    "B0G4XV3HB6",
+    "B0CP9YBWMG",
+    "B0DQY7C2K4",
+    "B0H48P8N36"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -253,6 +256,30 @@
       "discount_percent": 53,
       "affiliate_link": "https://amazon.com/dp/B0G4XV3HB6?tag=golfdeals0d6-20",
       "sent_at": "2026-12-10T21:46:45.519234+00:00"
+    },
+    "B0CP9YBWMG": {
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Cream 2.0",
+      "deal_price": 20.0,
+      "original_price": 40.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CP9YBWMG?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T07:46:16.841753+00:00"
+    },
+    "B0DQY7C2K4": {
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Black 2.0",
+      "deal_price": 12.5,
+      "original_price": 25.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DQY7C2K4?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T07:50:21.391921+00:00"
+    },
+    "B0H48P8N36": {
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+      "deal_price": 17.5,
+      "original_price": 35.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H48P8N36?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T07:51:37.834393+00:00"
     }
   }
 }
