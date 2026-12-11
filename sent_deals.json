@@ -49,7 +49,8 @@
     "B0DZF2ZM19",
     "B0GF68F2H6",
     "B0H4L95L5R",
-    "B0GVHNR1N3"
+    "B0GVHNR1N3",
+    "B0B8B6N2G4"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -451,6 +452,14 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0GVHNR1N3?tag=golfdeals0d6-20",
       "sent_at": "2026-12-11T16:02:48.937058+00:00"
+    },
+    "B0B8B6N2G4": {
+      "title": "Shark Matrix Plus 2-in-1 Robot Vacuum & Mop, Black/Silver, RV2610WA",
+      "deal_price": 299.98,
+      "original_price": 699.99,
+      "discount_percent": 57,
+      "affiliate_link": "https://amazon.com/dp/B0B8B6N2G4?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T16:59:48.663558+00:00"
     }
   }
 }
