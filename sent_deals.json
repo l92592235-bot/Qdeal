@@ -50,7 +50,8 @@
     "B0GF68F2H6",
     "B0H4L95L5R",
     "B0GVHNR1N3",
-    "B0B8B6N2G4"
+    "B0B8B6N2G4",
+    "B0CCZ1SQ8G"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -460,6 +461,14 @@
       "discount_percent": 57,
       "affiliate_link": "https://amazon.com/dp/B0B8B6N2G4?tag=golfdeals0d6-20",
       "sent_at": "2026-12-11T16:59:48.663558+00:00"
+    },
+    "B0CCZ1SQ8G": {
+      "title": "Bose QuietComfort Bluetooth Headphones, Wireless Headphones with Active Over Ear Noise Cancelling and Mic, Deep Bass, Up to 24 Hours of Playtime, Cypress Green - Limited Edition",
+      "deal_price": 167.0,
+      "original_price": 359.0,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0CCZ1SQ8G?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T17:22:45.377101+00:00"
     }
   }
 }
