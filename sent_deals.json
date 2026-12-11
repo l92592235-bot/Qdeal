@@ -30,7 +30,15 @@
     "B0G4XV3HB6",
     "B0CP9YBWMG",
     "B0DQY7C2K4",
-    "B0H48P8N36"
+    "B0H48P8N36",
+    "B0FLYG9C4N",
+    "B0H7QWPWGH",
+    "B09J1TB7TB",
+    "B09K1HHZTM",
+    "B0FFGPRMXY",
+    "B0FFGR9YXN",
+    "B0GGDX4WLC",
+    "B0CD2ZW34H"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -280,6 +288,70 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0H48P8N36?tag=golfdeals0d6-20",
       "sent_at": "2026-12-11T07:51:37.834393+00:00"
+    },
+    "B0FLYG9C4N": {
+      "title": "Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime, Ice Blue - Limited Edition Color",
+      "deal_price": 167.0,
+      "original_price": 359.0,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0FLYG9C4N?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:09:36.428297+00:00"
+    },
+    "B0H7QWPWGH": {
+      "title": "Lefant M210 Omni Robot Vacuum and Mop, 20,000Pa Suction",
+      "deal_price": 219.98,
+      "original_price": 499.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0H7QWPWGH?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:10:33.410976+00:00"
+    },
+    "B09J1TB7TB": {
+      "title": "Ring Spotlight Cam Plus (1st Gen), Home or business security, White",
+      "deal_price": 69.99,
+      "original_price": 149.99,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B09J1TB7TB?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:10:48.593743+00:00"
+    },
+    "B09K1HHZTM": {
+      "title": "Ring Spotlight Cam Plus (1st Gen), Home or business security, Black",
+      "deal_price": 69.99,
+      "original_price": 149.99,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B09K1HHZTM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:11:03.228024+00:00"
+    },
+    "B0FFGPRMXY": {
+      "title": "Wulcea Graphene Heated Vest for Women Waterproof Lightweight Puffer Thermal",
+      "deal_price": 62.99,
+      "original_price": 129.99,
+      "discount_percent": 52,
+      "affiliate_link": "https://amazon.com/dp/B0FFGPRMXY?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:11:29.708562+00:00"
+    },
+    "B0FFGR9YXN": {
+      "title": "Wulcea Graphene Heated Vest for Women Waterproof Lightweight Puffer Thermal",
+      "deal_price": 59.99,
+      "original_price": 129.99,
+      "discount_percent": 54,
+      "affiliate_link": "https://amazon.com/dp/B0FFGR9YXN?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:11:44.055653+00:00"
+    },
+    "B0GGDX4WLC": {
+      "title": "Blink Outdoor XR+ — Extended Range Wireless Outdoor 4 Camera with 10x security coverage powered by Blink's proprietary XR technology — 6 camera system",
+      "deal_price": 149.99,
+      "original_price": 499.99,
+      "discount_percent": 70,
+      "affiliate_link": "https://amazon.com/dp/B0GGDX4WLC?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:11:58.601816+00:00"
+    },
+    "B0CD2ZW34H": {
+      "title": "Ring Indoor Cam, Home or business security in 1080p HD video, 4-pack, Black",
+      "deal_price": 79.96,
+      "original_price": 199.96,
+      "discount_percent": 60,
+      "affiliate_link": "https://amazon.com/dp/B0CD2ZW34H?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-11T08:12:12.727143+00:00"
     }
   }
 }
