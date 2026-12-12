@@ -51,7 +51,11 @@
     "B0H4L95L5R",
     "B0GVHNR1N3",
     "B0B8B6N2G4",
-    "B0CCZ1SQ8G"
+    "B0CCZ1SQ8G",
+    "B07FK2WNW4",
+    "B0GN1XZMGF",
+    "B0CDLT9DZL",
+    "B0HHPRKNH2"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -469,6 +473,38 @@
       "discount_percent": 53,
       "affiliate_link": "https://amazon.com/dp/B0CCZ1SQ8G?tag=golfdeals0d6-20",
       "sent_at": "2026-12-11T17:22:45.377101+00:00"
+    },
+    "B07FK2WNW4": {
+      "title": "Klipsch R-120SW Subwoofer, Black",
+      "deal_price": 265.0,
+      "original_price": 599.0,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B07FK2WNW4?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T02:01:37.012983+00:00"
+    },
+    "B0GN1XZMGF": {
+      "title": "NIMO 15.6\" FHD Light-Gaming-Laptop, 8 Cores AMD Ryzen 7 (Beat i7 12650H up to 4.75GHz) Radeon 680M, 100W Fast PD Backlit-KB 8GB DDR5 256GB SSD AI Content Creators & Student Entertainment Productivity",
+      "deal_price": 549.99,
+      "original_price": 1299.99,
+      "discount_percent": 58,
+      "affiliate_link": "https://amazon.com/dp/B0GN1XZMGF?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T02:06:22.883921+00:00"
+    },
+    "B0CDLT9DZL": {
+      "title": "15.6'' Digital Picture Frame with 1920x1080 IPS Touch Screen, 32GB Frameo WiFi Digital Photo Frame, Share Photos/Videos and Send Best Wishes via Free App",
+      "deal_price": 109.99,
+      "original_price": 299.99,
+      "discount_percent": 63,
+      "affiliate_link": "https://amazon.com/dp/B0CDLT9DZL?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T02:07:37.785054+00:00"
+    },
+    "B0HHPRKNH2": {
+      "title": "Shark Navigator 2-in-1 Robot Vacuum & Mop, AVA111E2",
+      "deal_price": 299.99,
+      "original_price": 599.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HHPRKNH2?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T02:08:03.459906+00:00"
     }
   }
 }
