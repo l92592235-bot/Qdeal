@@ -55,7 +55,8 @@
     "B07FK2WNW4",
     "B0GN1XZMGF",
     "B0CDLT9DZL",
-    "B0HHPRKNH2"
+    "B0HHPRKNH2",
+    "B0CSLLD339"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -505,6 +506,14 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0HHPRKNH2?tag=golfdeals0d6-20",
       "sent_at": "2026-12-12T02:08:03.459906+00:00"
+    },
+    "B0CSLLD339": {
+      "title": "Yatoshi 15 Piece White Knife Block Set - Pro Kitchen Knife Set Ultra Sharp High Carbon Stainless Steel with Ergonomic Handle",
+      "deal_price": 149.99,
+      "original_price": 299.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CSLLD339?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T02:59:35.963795+00:00"
     }
   }
 }
