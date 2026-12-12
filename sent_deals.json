@@ -57,7 +57,9 @@
     "B0CDLT9DZL",
     "B0HHPRKNH2",
     "B0CSLLD339",
-    "B0CHV28SHQ"
+    "B0CHV28SHQ",
+    "B0GGTRQW6N",
+    "B0H1RMPJ96"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -523,6 +525,22 @@
       "discount_percent": 60,
       "affiliate_link": "https://amazon.com/dp/B0CHV28SHQ?tag=golfdeals0d6-20",
       "sent_at": "2026-12-12T03:33:16.736128+00:00"
+    },
+    "B0GGTRQW6N": {
+      "title": "Ring Battery Doorbell 2K Plus (newest model), Retinal 2K with wide-angle video, up to 6x Enhanced Zoom, Night Vision, and Quick Release Battery Pack, Polished Sandstone",
+      "deal_price": 89.99,
+      "original_price": 194.98,
+      "discount_percent": 54,
+      "affiliate_link": "https://amazon.com/dp/B0GGTRQW6N?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T04:56:31.385697+00:00"
+    },
+    "B0H1RMPJ96": {
+      "title": "Ring Outdoor Cam 2K (newest model), Plug-In, Home or business security, Wide-Angle Retinal 2K Video, 6x Enhanced Zoom, Night Vision, 4-Pack, White",
+      "deal_price": 199.96,
+      "original_price": 399.96,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H1RMPJ96?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T04:56:57.796685+00:00"
     }
   }
 }
