@@ -59,7 +59,8 @@
     "B0CSLLD339",
     "B0CHV28SHQ",
     "B0GGTRQW6N",
-    "B0H1RMPJ96"
+    "B0H1RMPJ96",
+    "B0HMMR9SNG"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -541,6 +542,14 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0H1RMPJ96?tag=golfdeals0d6-20",
       "sent_at": "2026-12-12T04:56:57.796685+00:00"
+    },
+    "B0HMMR9SNG": {
+      "title": "Permanent Outdoor Lights for House, 99ft Smart RGB Christmas Lights",
+      "deal_price": 59.99,
+      "original_price": 166.99,
+      "discount_percent": 64,
+      "affiliate_link": "https://amazon.com/dp/B0HMMR9SNG?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T11:53:32.529073+00:00"
     }
   }
 }
