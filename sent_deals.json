@@ -60,7 +60,10 @@
     "B0CHV28SHQ",
     "B0GGTRQW6N",
     "B0H1RMPJ96",
-    "B0HMMR9SNG"
+    "B0HMMR9SNG",
+    "B0H9YY6GJP",
+    "B0GYYXXCRV",
+    "B0HJ7TCQNJ"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -550,6 +553,30 @@
       "discount_percent": 64,
       "affiliate_link": "https://amazon.com/dp/B0HMMR9SNG?tag=golfdeals0d6-20",
       "sent_at": "2026-12-12T11:53:32.529073+00:00"
+    },
+    "B0H9YY6GJP": {
+      "title": "500PCS Magnetic Blocks, Building Blocks Cubes for Kids Age 4-8, 0.8in Magnetic Tiles for Toddler STEM Sensory, Magnetic Toys for Boys & Girls Age 3 4 5 6 7 8 9 10 11 12 Christmas Birthday Gifts",
+      "deal_price": 69.99,
+      "original_price": 174.99,
+      "discount_percent": 60,
+      "affiliate_link": "https://amazon.com/dp/B0H9YY6GJP?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T21:24:51.119067+00:00"
+    },
+    "B0GYYXXCRV": {
+      "title": "Spalding TF1000 Smart Basketball - Shot Tracking App & 1 Year Subscription",
+      "deal_price": 149.99,
+      "original_price": 299.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GYYXXCRV?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T21:26:34.406790+00:00"
+    },
+    "B0HJ7TCQNJ": {
+      "title": "Cordless Vacuum Cleaner, 75Mins/55KPa/650W, Rechargeable",
+      "deal_price": 138.99,
+      "original_price": 348.99,
+      "discount_percent": 60,
+      "affiliate_link": "https://amazon.com/dp/B0HJ7TCQNJ?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-12T21:26:49.514656+00:00"
     }
   }
 }
