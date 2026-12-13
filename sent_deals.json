@@ -63,7 +63,8 @@
     "B0HMMR9SNG",
     "B0H9YY6GJP",
     "B0GYYXXCRV",
-    "B0HJ7TCQNJ"
+    "B0HJ7TCQNJ",
+    "B0HHDLMRFJ"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -577,6 +578,14 @@
       "discount_percent": 60,
       "affiliate_link": "https://amazon.com/dp/B0HJ7TCQNJ?tag=golfdeals0d6-20",
       "sent_at": "2026-12-12T21:26:49.514656+00:00"
+    },
+    "B0HHDLMRFJ": {
+      "title": "Sound Bar for Smart TV, 80W Bluetooth Sound Bar with ARC/Opt/AUX Connection",
+      "deal_price": 64.98,
+      "original_price": 199.99,
+      "discount_percent": 68,
+      "affiliate_link": "https://amazon.com/dp/B0HHDLMRFJ?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-13T03:27:35.894023+00:00"
     }
   }
 }
