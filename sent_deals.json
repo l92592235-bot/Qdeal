@@ -64,7 +64,11 @@
     "B0H9YY6GJP",
     "B0GYYXXCRV",
     "B0HJ7TCQNJ",
-    "B0HHDLMRFJ"
+    "B0HHDLMRFJ",
+    "B0CZPHPJLN",
+    "B0CZPGX972",
+    "B0CZPLV566",
+    "B0HB3NQNFM"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -586,6 +590,38 @@
       "discount_percent": 68,
       "affiliate_link": "https://amazon.com/dp/B0HHDLMRFJ?tag=golfdeals0d6-20",
       "sent_at": "2026-12-13T03:27:35.894023+00:00"
+    },
+    "B0CZPHPJLN": {
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
+      "deal_price": 99.95,
+      "original_price": 199.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CZPHPJLN?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-13T09:25:49.442756+00:00"
+    },
+    "B0CZPGX972": {
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Cloud Pink",
+      "deal_price": 99.95,
+      "original_price": 199.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CZPGX972?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-13T09:26:15.498420+00:00"
+    },
+    "B0CZPLV566": {
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
+      "deal_price": 99.95,
+      "original_price": 199.95,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CZPLV566?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-13T09:26:29.517799+00:00"
+    },
+    "B0HB3NQNFM": {
+      "title": "NIMO 15.6\" FHD Light-Gaming-Laptop, 8 Cores AMD Ryzen 7 8GB RAM 512GB SSD (Beat i7 12650H up to 4.75GHz) Radeon 680M, 100W Fast PD Backlit-KB AI Content Creators & Student Entertainment Productivity",
+      "deal_price": 599.99,
+      "original_price": 1199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HB3NQNFM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-13T09:26:56.210317+00:00"
     }
   }
 }
