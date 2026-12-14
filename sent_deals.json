@@ -70,7 +70,9 @@
     "B0CZPLV566",
     "B0HB3NQNFM",
     "B0HJ1WV4W5",
-    "B0C3TGRLLM"
+    "B0C3TGRLLM",
+    "B0H1J84KT4",
+    "B0HHMMZR7T"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -640,6 +642,22 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0C3TGRLLM?tag=golfdeals0d6-20",
       "sent_at": "2026-12-14T01:37:33.009111+00:00"
+    },
+    "B0H1J84KT4": {
+      "title": "Ring Outdoor Cam 2K (newest model), Plug-In, Home or business security, Wide-Angle Retinal 2K Video, 6x Enhanced Zoom, Night Vision, 3-Pack, Black",
+      "deal_price": 149.97,
+      "original_price": 299.97,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H1J84KT4?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-14T16:44:14.559340+00:00"
+    },
+    "B0HHMMZR7T": {
+      "title": "imarku Knife Set, 20PCS High Carbon Japanese Kitchen Knife Set with Block",
+      "deal_price": 259.99,
+      "original_price": 519.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HHMMZR7T?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-14T16:45:33.412568+00:00"
     }
   }
 }
