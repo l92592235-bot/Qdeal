@@ -68,7 +68,9 @@
     "B0CZPHPJLN",
     "B0CZPGX972",
     "B0CZPLV566",
-    "B0HB3NQNFM"
+    "B0HB3NQNFM",
+    "B0HJ1WV4W5",
+    "B0C3TGRLLM"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -622,6 +624,22 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0HB3NQNFM?tag=golfdeals0d6-20",
       "sent_at": "2026-12-13T09:26:56.210317+00:00"
+    },
+    "B0HJ1WV4W5": {
+      "title": "Ice Cream Maker & Slushie Machine Soft Serve Ice Cream Machine 7 Presets",
+      "deal_price": 269.99,
+      "original_price": 619.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0HJ1WV4W5?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-14T01:37:17.369655+00:00"
+    },
+    "B0C3TGRLLM": {
+      "title": "DEWALT 20V MAX Cordless Drill Driver Set with Battery, Charger (DCD777D1)",
+      "deal_price": 89.0,
+      "original_price": 179.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0C3TGRLLM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-14T01:37:33.009111+00:00"
     }
   }
 }
