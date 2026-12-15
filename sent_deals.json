@@ -72,7 +72,9 @@
     "B0HJ1WV4W5",
     "B0C3TGRLLM",
     "B0H1J84KT4",
-    "B0HHMMZR7T"
+    "B0HHMMZR7T",
+    "B0HGXDX99C",
+    "B098X3ZKNF"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -658,6 +660,22 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0HHMMZR7T?tag=golfdeals0d6-20",
       "sent_at": "2026-12-14T16:45:33.412568+00:00"
+    },
+    "B0HGXDX99C": {
+      "title": "imarku Knife Set, 20-Piece Stainless Steel Kitchen Knife Set with Block",
+      "deal_price": 199.99,
+      "original_price": 399.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HGXDX99C?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-15T05:07:05.985833+00:00"
+    },
+    "B098X3ZKNF": {
+      "title": "Venustas Unisex Dual-Control Heated Jacket with Battery, Up to 20H Warmth",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B098X3ZKNF?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-15T05:07:20.493220+00:00"
     }
   }
 }
