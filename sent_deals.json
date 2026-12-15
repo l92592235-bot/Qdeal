@@ -74,7 +74,11 @@
     "B0H1J84KT4",
     "B0HHMMZR7T",
     "B0HGXDX99C",
-    "B098X3ZKNF"
+    "B098X3ZKNF",
+    "B0FNDG2TNK",
+    "B0HSMSKL3P",
+    "B0CW2XKM78",
+    "B0DG8X6481"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -676,6 +680,38 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B098X3ZKNF?tag=golfdeals0d6-20",
       "sent_at": "2026-12-15T05:07:20.493220+00:00"
+    },
+    "B0FNDG2TNK": {
+      "title": "KNKA Air Purifiers for Home Bedroom Up to 1,695 Ft² in 1 Hr, APH4000, White",
+      "deal_price": 99.99,
+      "original_price": 259.99,
+      "discount_percent": 62,
+      "affiliate_link": "https://amazon.com/dp/B0FNDG2TNK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-15T13:43:39.654585+00:00"
+    },
+    "B0HSMSKL3P": {
+      "title": "Food Warming Tray for Parties Buffet, 3-in-1 Modular Food Warmer,47.2\" x 12” Glass Surface Warming Mat for Buffet Thanksgiving Christmas Potluck,Safe for All Tabletops,Smart Temp & Timer Control Black",
+      "deal_price": 79.99,
+      "original_price": 179.99,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0HSMSKL3P?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-15T13:43:55.531233+00:00"
+    },
+    "B0CW2XKM78": {
+      "title": "CHULUX 20 Bar Stainless Steel Espresso Machine with Milk Frother for Latte",
+      "deal_price": 69.9,
+      "original_price": 139.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CW2XKM78?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-15T13:44:10.217837+00:00"
+    },
+    "B0DG8X6481": {
+      "title": "CHULUX 20 Bar Stainless Steel Espresso Machine with Milk Frother, Black",
+      "deal_price": 69.9,
+      "original_price": 139.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DG8X6481?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-15T13:44:24.951481+00:00"
     }
   }
 }
