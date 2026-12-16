@@ -83,7 +83,9 @@
     "B0GHT3SNKN",
     "B0HBX4WW37",
     "B098WTN618",
-    "B0FLDLYCFZ"
+    "B0FLDLYCFZ",
+    "B0F691Z3R1",
+    "B0DDKS1QFK"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -757,6 +759,22 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0FLDLYCFZ?tag=golfdeals0d6-20",
       "sent_at": "2026-12-16T06:59:58.248585+00:00"
+    },
+    "B0F691Z3R1": {
+      "title": "True Classic Mens T-Shirts, Novelty Short Sleeve Crew Neck T Shirts for Men",
+      "deal_price": 98.99,
+      "original_price": 209.94,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0F691Z3R1?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T18:35:22.707291+00:00"
+    },
+    "B0DDKS1QFK": {
+      "title": "Venustas Unisex Dual-Control Heated Jacket with Battery, Up to 20H Warmth",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DDKS1QFK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T18:40:00.604193+00:00"
     }
   }
 }
