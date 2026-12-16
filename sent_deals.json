@@ -78,7 +78,12 @@
     "B0FNDG2TNK",
     "B0HSMSKL3P",
     "B0CW2XKM78",
-    "B0DG8X6481"
+    "B0DG8X6481",
+    "B0GX2LPFHV",
+    "B0GHT3SNKN",
+    "B0HBX4WW37",
+    "B098WTN618",
+    "B0FLDLYCFZ"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -712,6 +717,46 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0DG8X6481?tag=golfdeals0d6-20",
       "sent_at": "2026-12-15T13:44:24.951481+00:00"
+    },
+    "B0GX2LPFHV": {
+      "title": "Ring Floodlight Cam 2K (newest model), Wired, Home or business security, Wide-Angle Retinal 2K Video, 6x Enhanced Zoom, Ultra-Bright Floodlights, 3-Pack, White",
+      "deal_price": 299.97,
+      "original_price": 599.97,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GX2LPFHV?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T06:54:31.930687+00:00"
+    },
+    "B0GHT3SNKN": {
+      "title": "Ring Wired Doorbell 2K Plus (Newest Model) — Retinal 2K with wide-angle video, 6x Enhanced Zoom, and Night Vision, Polished Sandstone",
+      "deal_price": 89.99,
+      "original_price": 194.98,
+      "discount_percent": 54,
+      "affiliate_link": "https://amazon.com/dp/B0GHT3SNKN?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T06:58:37.950899+00:00"
+    },
+    "B0HBX4WW37": {
+      "title": "imarku Damascus Chef Knife 8.34 Inch, 67-Layer Japanese Kitchen Knife",
+      "deal_price": 74.99,
+      "original_price": 149.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0HBX4WW37?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T06:59:04.967107+00:00"
+    },
+    "B098WTN618": {
+      "title": "Venustas Unisex Dual-Control Heated Jacket with Battery, Up to 20H Warmth",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B098WTN618?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T06:59:19.469850+00:00"
+    },
+    "B0FLDLYCFZ": {
+      "title": "Venustas Unisex Dual-Control Heated Jacket with Battery, Up to 20H Warmth",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FLDLYCFZ?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-16T06:59:58.248585+00:00"
     }
   }
 }
