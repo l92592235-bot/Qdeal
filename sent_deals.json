@@ -85,7 +85,11 @@
     "B098WTN618",
     "B0FLDLYCFZ",
     "B0F691Z3R1",
-    "B0DDKS1QFK"
+    "B0DDKS1QFK",
+    "B098X1MRKR",
+    "B0F95KBD1R",
+    "B0F95Y1RH2",
+    "B0F6N88NHD"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -775,6 +779,38 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0DDKS1QFK?tag=golfdeals0d6-20",
       "sent_at": "2026-12-16T18:40:00.604193+00:00"
+    },
+    "B098X1MRKR": {
+      "title": "Venustas Unisex Dual-Control Heated Jacket with Battery, Up to 20H Warmth",
+      "deal_price": 99.99,
+      "original_price": 199.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B098X1MRKR?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T01:19:52.034479+00:00"
+    },
+    "B0F95KBD1R": {
+      "title": "Blink Outdoor 2K+ (newest model) — Wireless smart security camera, 2K video resolution, enhanced audio, two-year battery. Sync Module Core included — 3 camera system (Black)",
+      "deal_price": 74.99,
+      "original_price": 219.99,
+      "discount_percent": 66,
+      "affiliate_link": "https://amazon.com/dp/B0F95KBD1R?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T01:20:47.811286+00:00"
+    },
+    "B0F95Y1RH2": {
+      "title": "Blink Outdoor 2K+ (newest model) — Wireless smart security camera, 2K video resolution, enhanced audio, two-year battery. Sync Module Core included — 1 camera system (White)",
+      "deal_price": 34.99,
+      "original_price": 99.99,
+      "discount_percent": 65,
+      "affiliate_link": "https://amazon.com/dp/B0F95Y1RH2?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T01:21:03.283229+00:00"
+    },
+    "B0F6N88NHD": {
+      "title": "AstroAI P10 12V 5000A Lithium Car Jump Starter Up to 10L Gas & 8L Diesel",
+      "deal_price": 59.99,
+      "original_price": 122.99,
+      "discount_percent": 51,
+      "affiliate_link": "https://amazon.com/dp/B0F6N88NHD?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T01:21:17.711664+00:00"
     }
   }
 }
