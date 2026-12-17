@@ -90,7 +90,10 @@
     "B0F95KBD1R",
     "B0F95Y1RH2",
     "B0F6N88NHD",
-    "B0DDKQ48TY"
+    "B0DDKQ48TY",
+    "B0F94STW82",
+    "B0F968JH9R",
+    "B0F3VV4KP5"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -820,6 +823,30 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0DDKQ48TY?tag=golfdeals0d6-20",
       "sent_at": "2026-12-17T08:03:38.632139+00:00"
+    },
+    "B0F94STW82": {
+      "title": "Blink Outdoor 2K+ (newest model) — Wireless smart security camera, 2K video resolution, enhanced audio, two-year battery. Sync Module Core included — 3 camera system (White)",
+      "deal_price": 74.99,
+      "original_price": 219.99,
+      "discount_percent": 66,
+      "affiliate_link": "https://amazon.com/dp/B0F94STW82?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T14:54:09.829638+00:00"
+    },
+    "B0F968JH9R": {
+      "title": "Blink Outdoor 2K+ (newest model) — Wireless smart security camera, 2K video resolution, enhanced audio, two-year battery. Sync Module Core included — 1 camera system (Black)",
+      "deal_price": 34.99,
+      "original_price": 99.99,
+      "discount_percent": 65,
+      "affiliate_link": "https://amazon.com/dp/B0F968JH9R?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T14:54:25.433002+00:00"
+    },
+    "B0F3VV4KP5": {
+      "title": "Mel&Syd 100% Australian Sheepskin Mini Boots with Arch Support Options",
+      "deal_price": 55.97,
+      "original_price": 129.97,
+      "discount_percent": 57,
+      "affiliate_link": "https://amazon.com/dp/B0F3VV4KP5?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-17T14:54:40.247962+00:00"
     }
   }
 }
