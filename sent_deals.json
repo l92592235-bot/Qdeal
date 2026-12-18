@@ -94,7 +94,8 @@
     "B0F94STW82",
     "B0F968JH9R",
     "B0F3VV4KP5",
-    "B0CLRB4QLM"
+    "B0CLRB4QLM",
+    "B0CLQY7B6D"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -856,6 +857,14 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0CLRB4QLM?tag=golfdeals0d6-20",
       "sent_at": "2026-12-17T20:18:18.561299+00:00"
+    },
+    "B0CLQY7B6D": {
+      "title": "Columbia Men's Ascender Softshell Jacket",
+      "deal_price": 62.5,
+      "original_price": 125.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CLQY7B6D?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T01:12:30.506319+00:00"
     }
   }
 }
