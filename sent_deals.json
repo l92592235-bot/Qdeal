@@ -95,7 +95,12 @@
     "B0F968JH9R",
     "B0F3VV4KP5",
     "B0CLRB4QLM",
-    "B0CLQY7B6D"
+    "B0CLQY7B6D",
+    "B0DJYTN4DW",
+    "B0DJYPYVTF",
+    "B0DJYQ6MHQ",
+    "B0DJYQ8NKZ",
+    "B0DDQLGDY3"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -865,6 +870,46 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0CLQY7B6D?tag=golfdeals0d6-20",
       "sent_at": "2026-12-18T01:12:30.506319+00:00"
+    },
+    "B0DJYTN4DW": {
+      "title": "Columbia Women’s Suttle Mountain Long Insulated Jacket",
+      "deal_price": 125.0,
+      "original_price": 250.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DJYTN4DW?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T07:38:26.285182+00:00"
+    },
+    "B0DJYPYVTF": {
+      "title": "Columbia Women’s Suttle Mountain Long Insulated Jacket",
+      "deal_price": 125.0,
+      "original_price": 250.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DJYPYVTF?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T07:38:52.588163+00:00"
+    },
+    "B0DJYQ6MHQ": {
+      "title": "Columbia Women’s Suttle Mountain Long Insulated Jacket",
+      "deal_price": 125.0,
+      "original_price": 250.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DJYQ6MHQ?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T07:39:07.458166+00:00"
+    },
+    "B0DJYQ8NKZ": {
+      "title": "Columbia Women’s Suttle Mountain Long Insulated Jacket",
+      "deal_price": 120.0,
+      "original_price": 250.0,
+      "discount_percent": 52,
+      "affiliate_link": "https://amazon.com/dp/B0DJYQ8NKZ?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T07:39:34.248592+00:00"
+    },
+    "B0DDQLGDY3": {
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Black & Gold",
+      "deal_price": 94.95,
+      "original_price": 199.95,
+      "discount_percent": 53,
+      "affiliate_link": "https://amazon.com/dp/B0DDQLGDY3?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T07:39:48.431348+00:00"
     }
   }
 }
