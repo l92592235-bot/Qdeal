@@ -100,7 +100,8 @@
     "B0DJYPYVTF",
     "B0DJYQ6MHQ",
     "B0DJYQ8NKZ",
-    "B0DDQLGDY3"
+    "B0DDQLGDY3",
+    "B0DGQ9W17X"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -910,6 +911,14 @@
       "discount_percent": 53,
       "affiliate_link": "https://amazon.com/dp/B0DDQLGDY3?tag=golfdeals0d6-20",
       "sent_at": "2026-12-18T07:39:48.431348+00:00"
+    },
+    "B0DGQ9W17X": {
+      "title": "Mel&Syd 100% Australian Sheepskin Mini Boots with Arch Support Options",
+      "deal_price": 55.96,
+      "original_price": 129.97,
+      "discount_percent": 57,
+      "affiliate_link": "https://amazon.com/dp/B0DGQ9W17X?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T14:37:45.835312+00:00"
     }
   }
 }
