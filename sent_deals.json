@@ -101,7 +101,10 @@
     "B0DJYQ6MHQ",
     "B0DJYQ8NKZ",
     "B0DDQLGDY3",
-    "B0DGQ9W17X"
+    "B0DGQ9W17X",
+    "B0G4XVPK52",
+    "B0CLR6BFV9",
+    "B0DW9JZKWK"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -919,6 +922,30 @@
       "discount_percent": 57,
       "affiliate_link": "https://amazon.com/dp/B0DGQ9W17X?tag=golfdeals0d6-20",
       "sent_at": "2026-12-18T14:37:45.835312+00:00"
+    },
+    "B0G4XVPK52": {
+      "title": "True Classic Mens T-Shirts, Novelty Short Sleeve Crew Neck T Shirts for Men",
+      "deal_price": 99.98,
+      "original_price": 209.94,
+      "discount_percent": 52,
+      "affiliate_link": "https://amazon.com/dp/B0G4XVPK52?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T20:18:39.968837+00:00"
+    },
+    "B0CLR6BFV9": {
+      "title": "Columbia Men's Ascender Softshell Jacket",
+      "deal_price": 62.5,
+      "original_price": 125.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0CLR6BFV9?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T20:22:14.974683+00:00"
+    },
+    "B0DW9JZKWK": {
+      "title": "INSIGNIA 55-inch Class QF Series LED 4K UHD QLED Smart Fire TV with Alexa Voice Remote (NS55-UQFL26)",
+      "deal_price": 199.99,
+      "original_price": 399.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0DW9JZKWK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-18T20:23:57.174648+00:00"
     }
   }
 }
