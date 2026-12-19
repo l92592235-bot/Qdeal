@@ -104,7 +104,10 @@
     "B0DGQ9W17X",
     "B0G4XVPK52",
     "B0CLR6BFV9",
-    "B0DW9JZKWK"
+    "B0DW9JZKWK",
+    "B0BFR8TJVX",
+    "B0FHWG4DLG",
+    "B0GT5F6T79"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -946,6 +949,30 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0DW9JZKWK?tag=golfdeals0d6-20",
       "sent_at": "2026-12-18T20:23:57.174648+00:00"
+    },
+    "B0BFR8TJVX": {
+      "title": "imarku 10 PCS Stainless Steel Drawer Knife Set with Wooden Organizer",
+      "deal_price": 109.99,
+      "original_price": 219.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0BFR8TJVX?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T01:06:02.107154+00:00"
+    },
+    "B0FHWG4DLG": {
+      "title": "eufy Permanent Outdoor Lights E22, 100ft+ 50ft kit (Total 150ft) with 90 Triple-LED Lights, Smart RGBWW, Up to IP67 Waterproof, AI Lighting Themes for Halloween, Christmas, Links with Cameras, White",
+      "deal_price": 199.99,
+      "original_price": 489.99,
+      "discount_percent": 59,
+      "affiliate_link": "https://amazon.com/dp/B0FHWG4DLG?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T01:06:16.931102+00:00"
+    },
+    "B0GT5F6T79": {
+      "title": "Ring Wired Doorbell (newest model), Retinal 2K with wide-angle video, up to 6x Enhanced Zoom, and Two-Way Talk 2-pack, Speckled Gray",
+      "deal_price": 79.98,
+      "original_price": 159.98,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GT5F6T79?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T01:06:31.813720+00:00"
     }
   }
 }
