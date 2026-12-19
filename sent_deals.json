@@ -107,7 +107,9 @@
     "B0DW9JZKWK",
     "B0BFR8TJVX",
     "B0FHWG4DLG",
-    "B0GT5F6T79"
+    "B0GT5F6T79",
+    "B0D4DW6BXC",
+    "B0DGQCFB2G"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -973,6 +975,22 @@
       "discount_percent": 50,
       "affiliate_link": "https://amazon.com/dp/B0GT5F6T79?tag=golfdeals0d6-20",
       "sent_at": "2026-12-19T01:06:31.813720+00:00"
+    },
+    "B0D4DW6BXC": {
+      "title": "eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",
+      "deal_price": 129.99,
+      "original_price": 329.99,
+      "discount_percent": 61,
+      "affiliate_link": "https://amazon.com/dp/B0D4DW6BXC?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T07:21:37.930773+00:00"
+    },
+    "B0DGQCFB2G": {
+      "title": "Mel&Syd 100% Australian Sheepskin Mini Boots with Arch Support Options",
+      "deal_price": 55.96,
+      "original_price": 129.97,
+      "discount_percent": 57,
+      "affiliate_link": "https://amazon.com/dp/B0DGQCFB2G?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T07:21:52.731541+00:00"
     }
   }
 }
