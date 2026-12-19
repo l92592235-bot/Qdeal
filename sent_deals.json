@@ -109,7 +109,20 @@
     "B0FHWG4DLG",
     "B0GT5F6T79",
     "B0D4DW6BXC",
-    "B0DGQCFB2G"
+    "B0DGQCFB2G",
+    "B09715G57M",
+    "B0H7FF64NK",
+    "B0BQPZ7DMV",
+    "B0FH6S5RXP",
+    "B0FHJ7TKZM",
+    "B0H7YZHZ4C",
+    "B0DJGDC3BD",
+    "B0F2TQBG6T",
+    "B0C5Y79XWP",
+    "B0C5Y7Y2VT",
+    "B08H44XQ9T",
+    "B08H4D4FQG",
+    "B08H4FZQVS"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -991,6 +1004,110 @@
       "discount_percent": 57,
       "affiliate_link": "https://amazon.com/dp/B0DGQCFB2G?tag=golfdeals0d6-20",
       "sent_at": "2026-12-19T07:21:52.731541+00:00"
+    },
+    "B09715G57M": {
+      "title": "Ends in 18:15:37",
+      "deal_price": 49.0,
+      "original_price": 109.99,
+      "discount_percent": 55,
+      "affiliate_link": "https://amazon.com/dp/B09715G57M?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:46:20.005280+00:00"
+    },
+    "B0H7FF64NK": {
+      "title": "Just Dance 2027: Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+      "deal_price": 13.99,
+      "original_price": 39.99,
+      "discount_percent": 65,
+      "affiliate_link": "https://amazon.com/dp/B0H7FF64NK?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:47:15.865677+00:00"
+    },
+    "B0BQPZ7DMV": {
+      "title": "Ends in 18:00:38",
+      "deal_price": 24.0,
+      "original_price": 54.95,
+      "discount_percent": 56,
+      "affiliate_link": "https://amazon.com/dp/B0BQPZ7DMV?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:48:48.367606+00:00"
+    },
+    "B0FH6S5RXP": {
+      "title": "Limited Prime deal",
+      "deal_price": 13.0,
+      "original_price": 26.0,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0FH6S5RXP?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:50:21.088835+00:00"
+    },
+    "B0FHJ7TKZM": {
+      "title": "Ring Battery Doorbell 2K (newest model), Speckled Gray",
+      "deal_price": 39.99,
+      "original_price": 99.99,
+      "discount_percent": 60,
+      "affiliate_link": "https://amazon.com/dp/B0FHJ7TKZM?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:50:36.448926+00:00"
+    },
+    "B0H7YZHZ4C": {
+      "title": "Beats Studio Pro Premium Wireless Over-Ear Headphones- Up to 40-Hour Battery Life, Active Noise Cancelling, Great for Travel & Commuting, USB-C Lossless Audio - Amazon Exclusive Khaki",
+      "deal_price": 149.95,
+      "original_price": 299.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0H7YZHZ4C?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:50:51.652015+00:00"
+    },
+    "B0DJGDC3BD": {
+      "title": "Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setup, find shows faster with Alexa+",
+      "deal_price": 17.99,
+      "original_price": 39.99,
+      "discount_percent": 55,
+      "affiliate_link": "https://amazon.com/dp/B0DJGDC3BD?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:51:06.517747+00:00"
+    },
+    "B0F2TQBG6T": {
+      "title": "Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 4-Pack",
+      "deal_price": 39.99,
+      "original_price": 79.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0F2TQBG6T?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:51:21.699012+00:00"
+    },
+    "B0C5Y79XWP": {
+      "title": "Levi's Men's Faux Leather Aviator Bomber Jacket With Sherpa Collar",
+      "deal_price": 54.67,
+      "original_price": 119.99,
+      "discount_percent": 54,
+      "affiliate_link": "https://amazon.com/dp/B0C5Y79XWP?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:51:36.724673+00:00"
+    },
+    "B0C5Y7Y2VT": {
+      "title": "Levi's Men's Faux Leather Aviator Bomber Jacket With Sherpa Collar",
+      "deal_price": 59.47,
+      "original_price": 119.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0C5Y7Y2VT?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:51:51.592063+00:00"
+    },
+    "B08H44XQ9T": {
+      "title": "Cole Haan Men's Signature Quilted Jacket Coat",
+      "deal_price": 62.49,
+      "original_price": 250.0,
+      "discount_percent": 75,
+      "affiliate_link": "https://amazon.com/dp/B08H44XQ9T?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:52:30.780086+00:00"
+    },
+    "B08H4D4FQG": {
+      "title": "Cole Haan Men's Signature Quilted Jacket Coat",
+      "deal_price": 71.23,
+      "original_price": 250.0,
+      "discount_percent": 72,
+      "affiliate_link": "https://amazon.com/dp/B08H4D4FQG?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:52:45.726055+00:00"
+    },
+    "B08H4FZQVS": {
+      "title": "Cole Haan Men's Signature Quilted Jacket Coat",
+      "deal_price": 75.0,
+      "original_price": 250.0,
+      "discount_percent": 70,
+      "affiliate_link": "https://amazon.com/dp/B08H4FZQVS?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T13:53:01.093771+00:00"
     }
   }
 }
