@@ -122,7 +122,9 @@
     "B0C5Y7Y2VT",
     "B08H44XQ9T",
     "B08H4D4FQG",
-    "B08H4FZQVS"
+    "B08H4FZQVS",
+    "B0GQJ16BYP",
+    "B0D7D8HCPB"
   ],
   "deals": {
     "B0D7N2KWLH": {
@@ -1108,6 +1110,22 @@
       "discount_percent": 70,
       "affiliate_link": "https://amazon.com/dp/B08H4FZQVS?tag=golfdeals0d6-20",
       "sent_at": "2026-12-19T13:53:01.093771+00:00"
+    },
+    "B0GQJ16BYP": {
+      "title": "Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 4-Pack (Colors)",
+      "deal_price": 39.99,
+      "original_price": 79.99,
+      "discount_percent": 50,
+      "affiliate_link": "https://amazon.com/dp/B0GQJ16BYP?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T18:01:06.090914+00:00"
+    },
+    "B0D7D8HCPB": {
+      "title": "Cole Haan Men's Signature Quilted Jacket Coat",
+      "deal_price": 75.0,
+      "original_price": 250.0,
+      "discount_percent": 70,
+      "affiliate_link": "https://amazon.com/dp/B0D7D8HCPB?tag=golfdeals0d6-20",
+      "sent_at": "2026-12-19T18:03:51.636868+00:00"
     }
   }
 }
